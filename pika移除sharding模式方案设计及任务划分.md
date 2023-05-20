@@ -3,7 +3,7 @@
 pika当前支持sharding模式和classic经典模式，但是当前的sharding模式一方面是性能跟不上，问题比较多，另外sharding模式的有，slot、partition、table等概念，非常混乱，我们打算删除sharding模式，用codis+classic模式实现分布式。
 sharding模式的代码已经基本上删除完成，但是适配codis去做集群，需要删除classic经典模式下的table和partition的概念，具体逻辑如下图所示：
 
-原来的逻辑：                                               改造后的逻辑：
+原来的逻辑：                                           
 
 
 

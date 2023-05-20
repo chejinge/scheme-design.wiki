@@ -1,9 +1,11 @@
 # 背景
 
 pika当前支持sharding模式和classic经典模式，但是当前的sharding模式一方面是性能跟不上，问题比较多，另外sharding模式的有，slot、partition、table等概念，非常混乱，我们打算删除sharding模式，用codis+classic模式实现分布式。
+sharding模式的代码已经基本上删除完成，当前是删除classic经典模式下的table和partition的概念，具体逻辑如下图所示：
+
 
 # 方案设计
-本次主要是要删除sharding模式的代码，
+本次主要是要删除sharding模式的代码，同时将classic模式下的table、partition、slot概念去除掉，统一用db。
 
 
 #

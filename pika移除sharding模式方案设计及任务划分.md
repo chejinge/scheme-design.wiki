@@ -96,6 +96,15 @@ pika_stable_log.h/.cc
 |                |        |            |
 |                |        |            |
 
+# 参考资料
+1、xcache 实现：
+
+https://github.com/XimalayaCloud/xcache
+
+2.pika在2018年12月之前的pika代码是可以直接适配codis的，代码连接：
+https://github.com/OpenAtomFoundation/pika/tree/pika_codis
+
+
 #
 
 

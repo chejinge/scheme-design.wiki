@@ -21,6 +21,45 @@ sharding模式的代码已经基本上删除完成，但是适配codis去做集�
 
 2.去除classic经典模块的table和partition概念，统一用db替代，classic经典模式下一个pika_server会启动一个db,对应五种类型的blackwidow。
 
+主要涉及到的模块及文件主要有：
+
+## 命令实现部分
+管理类命令实现： 
+pika_admin.h/cc
+
+命令映射表实现:
+pika_command.h/cc
+
+Geo命令实现
+pika_geo.h/cc
+
+
+## 数据结构实现部分
+
+kv数据实现：
+pika_kv.h/cc
+
+bitmap相关实现：
+pika_bit.h/cc
+
+list数据结构实现：
+pika_list.h/cc
+
+hash数据结构实现
+pika_hash.h/cc
+
+set数据结构实现
+pika_set.h/cc
+
+zset数据结构实现
+pika_zset.h/cc
+
+## pika启动及配置部分
+定义pika_server
+pika_server.h/cc
+
+配置文件：
+pika_conf.h/cc
 
 
 

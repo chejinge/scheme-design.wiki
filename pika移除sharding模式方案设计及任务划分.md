@@ -96,6 +96,8 @@ pika_stable_log.h/.cc
 |                |        |            |
 |                |        |            |
 
+## 每个模块修改方案
+
 # 参考资料
 1、xcache 实现：
 

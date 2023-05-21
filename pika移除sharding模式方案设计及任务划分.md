@@ -4,6 +4,9 @@ pika当前支持sharding模式和classic经典模式，但是当前的sharding�
 sharding模式的代码已经基本上删除完成，但是适配codis去做集群，需要删除classic经典模式下的table和partition的概念，具体的slot、partition、table之间的关系变化如下图所示：
 
 原来的逻辑：                                           
+![image](https://github.com/chejinge/scheme-design/assets/64316617/c6f9e580-bb3c-47e7-8e18-a820614844a2)
+改动后的逻辑：
+![image](https://github.com/chejinge/scheme-design/assets/64316617/49676a73-cd23-4d9a-b459-60f200d31ec8)
 
 
 

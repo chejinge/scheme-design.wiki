@@ -54,12 +54,22 @@ pika_set.h/cc
 zset数据结构实现
 pika_zset.h/cc
 
+meta数据实现：
+pika_meta.h/pika_meta.cc
+
 ## pika启动及配置部分
 定义pika_server
 pika_server.h/cc
 
 配置文件：
 pika_conf.h/cc
+
+## 功能实现部分
+pika_repl_client.cc/.h
+pika_repl_server.cc/.h
+pika_repl_bgworker.cc/.h
+pika_rm.cc/.h
+
 
 
 

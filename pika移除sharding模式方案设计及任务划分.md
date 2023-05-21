@@ -14,6 +14,8 @@ sharding模式的代码已经基本上删除完成，但是适配codis去做集�
 
 # 方案设计
 本次主要是要删除sharding模式的代码，同时将classic模式下的table、partition、slot概念去除掉，统一用db。
+主要涉及到的模块主要有：
+
 
 
 #

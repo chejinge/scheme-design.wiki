@@ -33,6 +33,8 @@ pika_command.h/cc
 Geo命令实现
 pika_geo.h/cc
 
+pika_cmd_table_manager.h/.cc
+
 
 ## 数据结构实现部分
 
@@ -72,6 +74,12 @@ pika_repl_server.cc/.h
 pika_repl_bgworker.cc/.h
 
 pika_rm.cc/.h
+
+pika_consensus.cc/.h
+
+pika_data_distribution.cc/.h
+
+pika_stable_log.h/.cc
 
 
 

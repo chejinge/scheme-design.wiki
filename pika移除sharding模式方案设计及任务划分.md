@@ -98,6 +98,16 @@ pika_stable_log.h/.cc
 
 ## 每个模块修改方案
 
+### 命令实现部分
+命令实现部分需要将原来命令中的传入参数partition的去除，改成不需要传递参数的方式：
+例：
+
+![image](https://github.com/chejinge/scheme-design/assets/64316617/82b8c913-33e1-4570-85d5-44707e7c9d66)
+
+修改成为
+![image](https://github.com/chejinge/scheme-design/assets/64316617/c12c1d03-8139-41c6-8937-740dc640867f)
+
+
 # 参考资料
 1、xcache 实现：
 

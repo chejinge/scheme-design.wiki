@@ -107,6 +107,21 @@ pika_stable_log.h/.cc
 修改成为
 ![image](https://github.com/chejinge/scheme-design/assets/64316617/c12c1d03-8139-41c6-8937-740dc640867f)
 
+### 数据结构实现部分
+与命令实现部分的修改方法类似，将传入参数中的partition概念去掉，将调用处使用的partition换成db
+![image](https://github.com/chejinge/scheme-design/assets/64316617/91fa29aa-f4fc-4ffa-9840-85f288b2f80f)
+
+修改成为
+
+![image](https://github.com/chejinge/scheme-design/assets/64316617/4be92089-bcc4-4489-b381-f830d7ba37f5)
+
+函数实现部分
+![image](https://github.com/chejinge/scheme-design/assets/64316617/a3712f8e-5c70-4cff-91b1-5528ff2f9ff2)
+修改成为
+![image](https://github.com/chejinge/scheme-design/assets/64316617/b58f0f52-d41a-4af6-8eb7-6a46331797b9)
+
+### pika启动及配置部分
+这一部分相对前两部分的修改较为复杂，需要将
 
 # 参考资料
 1、xcache 实现：

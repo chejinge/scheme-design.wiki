@@ -14,11 +14,14 @@ sharding模式的代码已经基本上删除完成，但是适配codis去做集�
 
 # 方案设计
 本次主要是要删除sharding模式的代码，同时将classic模式下的table、partition、slot概念去除掉，统一用db。
+
 主要拆分成3个部分
 
 1.删除sharding模块的相关代码(该部分已经完成)
 
-2.去除classic经典模块的table和partition概念。
+2.去除classic经典模块的table和partition概念，统一用db替代，classic经典模式下一个pika_server会启动一个db,对应五种类型的blackwidow。
+
+
 
 
 #

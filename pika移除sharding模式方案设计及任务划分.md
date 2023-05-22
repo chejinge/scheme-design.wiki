@@ -4,17 +4,17 @@ pika当前支持sharding模式和classic经典模式，但是当前的sharding�
 sharding模式的代码已经基本上删除完成，但是适配codis去做集群，需要删除classic经典模式下的table和partition的概念，具体的slot、partition、table之间的关系变化如下图所示：
 
 原来的逻辑：                                           
-![image](https://github.com/chejinge/scheme-design/assets/64316617/0764cb83-4cb2-4671-b96b-14747d832a2e)
+![image](https://github.com/chejinge/scheme-design/assets/64316617/257d1668-32c5-4e9b-8bbe-641427621cc2)
 
 
 改动后的逻辑：
 
-![image](https://github.com/chejinge/scheme-design/assets/64316617/65362448-11f6-47d6-bf0d-62c0c9a6e259)
+![image](https://github.com/chejinge/scheme-design/assets/64316617/c2dcd1cf-ba55-4821-b257-8783c78ac017)
 
 
 
 # 方案设计
-本次主要是要删除sharding模式的代码，同时将classic模式下的table、partition、slot概念去除掉，统一用db。
+本次主要是要删除sharding模式的代码，同时将classic模式下的table、partition概念去除掉，统一用db和slot。
 
 主要拆分成3个部分
 
